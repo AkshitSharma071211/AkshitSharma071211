@@ -1,16 +1,21 @@
-## Hi there 👋
+Hey, I'm Akshit 
 
-<!--
-**AkshitSharma071211/AkshitSharma071211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a CSE student who's currently figuring out how all this coding stuff works.
 
-Here are some ideas to get you started:
+Currently learning-
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* C
+* Git & GitHub
+* Problem solving
+* The basics of programming
+
+Upcoming-
+
+Planning to get into Java, DSA and eventually build some good projects 
+
+A little about me
+
+* 🎓 CSE Student
+*  Currently writing way too much C code
+*  Gaming when I'm not coding
+*  Learning something new every day
